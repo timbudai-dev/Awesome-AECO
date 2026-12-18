@@ -1364,6 +1364,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser calculator that checks conduit fill for mixed conductor sizes and insulation types such as THHN and XHHW. It applies the NEC Chapter 9 percentage limits and picks the smallest conduit trade size that passes. The table values behind each result stay visible for review. Works without sign-up or email, useful when estimators price raceway during takeoff.
   *Website: [bidbacker.com](https://bidbacker.com/conduit-fill-calculator)*
 
+- **Bidbacker Electrical Bid Calculator**
+  Browser calculator for electrical contractors and estimators that turns a takeoff into a bid price. Enter labor hours and rate, material, equipment, overhead and profit. It shows the bid price with markup and margin side by side. That keeps a 20% markup from being read as a 20% margin. No sign-up or email needed. It sits next to the voltage drop and conduit fill calculators already listed in this section.
+  *Website: [bidbacker.com](https://bidbacker.com/electrical-bid-calculator?utm_source=awesomeaeco&utm_medium=github&utm_campaign=bidbacker)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**
